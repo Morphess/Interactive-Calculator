@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інтерактивний калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Калькулятор</h1>
+
+        <input type="text" id="display" readonly placeholder="0">
+
+        <div class="buttons">
+            <button class="clear" onclick="clearDisplay()">C</button>
+            <button onclick="backspace()">⌫</button>
+            <button onclick="val('/')">÷</button>
+            <button onclick="val('*')">×</button>
+
+            <button onclick="val('7')">7</button>
+            <button onclick="val('8')">8</button>
+            <button onclick="val('9')">9</button>
+
+            <button onclick="val('-')">−</button>
+            <button onclick="val('4')">4</button>
+            <button onclick="val('5')">5</button>
+            <button onclick="val('6')">6</button>
+            <button onclick="val('+')">+</button>
+
+            <button onclick="val('1')">1</button>
+            <button onclick="val('2')">2</button>
+            <button onclick="val('3')">3</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+            <button class="zero" onclick="val('0')">0</button>
+            <button onclick="val('.')">.</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
